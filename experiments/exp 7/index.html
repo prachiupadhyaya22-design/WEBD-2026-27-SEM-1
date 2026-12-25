@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Navigation Menu</title>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            border: 2px solid gray;
+            padding: 5px;
+            min-height: 100px;
+            width: 90%;
+            margin: 20px auto;
+        }
+
+        .header {
+            display: block;
+            background-color: lightgray;
+            text-align: center;
+            padding: 10px;
+            margin-bottom: 8px;
+        }
+
+        .header span {
+            display: inline;
+            color: red;
+        }
+
+        .menu a {
+            display: inline-block;
+            background-color: lightblue;
+            padding: 6px;
+            margin: 3px;
+            text-decoration: none;
+            color: black;
+            font-size: 14px;
+        }
+
+        .menu a:hover {
+            background-color: skyblue;
+        }
+
+        .menu {
+            overflow: auto;
+        }
+
+        .second-menu {
+            clear: both;
+        }
+
+        .second-menu a {
+            background-color: lightgreen;
+        }
+
+        .second-menu a:hover {
+            background-color: green;
+            color: white;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            My <span>Website</span> Navigation
+        </div>
+
+        <div class="menu">
+
+            <a href="#">Home</a>
+
+            <a href="#">About</a>
+
+            <a href="#">Services</a>
+
+            <a href="#">Contact</a>
+
+        </div>
+
+        <div class="menu second-menu">
+
+            <a href="#">Dashboard</a>
+
+            <a href="#">Profile</a>
+
+            <a href="#">Messages</a>
+
+            <a href="#">Logout</a>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>E-commerce Navbar</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+    }
+
+    .navbar {
+        background-color: #222;
+        color: white;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 25px;
+    }
+
+    .logo {
+        font-size: 25px;
+        font-weight: bold;
+    }
+
+    .menu {
+        display: flex;
+        gap: 25px;
+    }
+
+    .menu a,
+    .actions a {
+        color: white;
+        text-decoration: none;
+        font-size: 14px;
+    }
+
+    .actions {
+        display: flex;
+        gap: 20px;
+    }
+
+    .hamburger,
+    #menu-toggle {
+        display: none;
+    }
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .hamburger {
+        display: block;
+        font-size: 28px;
+        cursor: pointer;
+        order: 2;
+    }
+
+    .logo {
+        order: 1;
+    }
+
+    .actions {
+        order: 3;
+    }
+
+    .menu {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+        order: 4;
+        padding: 20px 0;
+        gap: 25px;
+        background-color: #333;
+    }
+
+    #menu-toggle:checked ~ .menu {
+        display: flex;
+    }
+
+}
+
+</style>
+
+</head>
+<body>
+
+    <nav class="navbar">
+
+        <div class="logo">ShopEase</div>
+
+        <input type="checkbox" id="menu-toggle">
+
+        <label for="menu-toggle" class="hamburger">
+            ☰
+        </label>
+
+        <div class="menu">
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">Categories</a>
+            <a href="#">Deals</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <div class="actions">
+            <a href="#">Cart 🛒</a>
+            <a href="#">Login</a>
+        </div>
+
+    </nav>
+
+    <h3>Welcome to ShopEase!</h3>
+    <p>Your one-stop destination for all shopping needs.</p>
+
+</body>
+</html>
