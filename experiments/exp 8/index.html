@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Profile Cards</title>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+        }
+
+        .container {
+            border: 1px solid black;
+            width: 80%;
+            min-height: 145px;
+            margin: 30px auto;
+            padding: 20px;
+
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .card {
+            width: 140px;
+            padding: 12px;
+            text-align: center;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+        }
+
+        .profile {
+            width: 45px;
+            height: 45px;
+            background-color: #087df0;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: auto;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        h3 {
+            font-size: 12px;
+            margin: 8px 0 4px;
+        }
+
+        p {
+            font-size: 10px;
+            color: gray;
+            margin: 3px 0;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="card">
+
+            <div class="profile">JK</div>
+
+            <h3>Jeet Kumar</h3>
+
+            <p>B.Tech - CSE</p>
+
+            <p>Roll No: 21CSE1007</p>
+
+            <p>1st Year</p>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="profile">AR</div>
+
+            <h3>Asha Rani</h3>
+
+            <p>B.Tech - IT</p>
+
+            <p>Roll No: 21IT1012</p>
+
+            <p>1st Year</p>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="profile">RK</div>
+
+            <h3>Rohit Kumar</h3>
+
+            <p>B.Tech - ECE</p>
+
+            <p>Roll No: 21ECE1009</p>
+
+            <p>1st Year</p>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
